@@ -1,13 +1,7 @@
 import ExploreBtn from "@/components/ExploreBtn";
 import EventCard from "@/components/EventCard";
+import { events } from "@/lib/constants";
 
-const events = [
-  { image:"/images/event1.jpg", title: "Event 1"},
-  { image:"/images/event2.jpg", title: "Event 2"},
-  { image:"/images/event3.jpg", title: "Event 3"},
-  { image:"/images/event4.jpg", title: "Event 4"},
-  { image:"/images/event5.jpg", title: "Event 5"},
-]
 
 const page = () => {
   return (
@@ -25,7 +19,7 @@ const page = () => {
         <ul className="events">
           {events.map((event) => (
             <li key={event.title}>
-              <EventCard {...event}/>
+              <EventCard {...event} />
             </li>
           ))}
         </ul>
